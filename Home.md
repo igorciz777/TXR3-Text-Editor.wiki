@@ -21,6 +21,9 @@ The text data is stored in `00026899.dat` and `00026900.dat`
 
 # Using the text editor
 
+> [!IMPORTANT]  
+> Remember to keep a backup of your game files.
+
 The program will ask you to open the previously extracted files
 
 ![1](https://github.com/user-attachments/assets/11c5dd39-e70c-4ea0-8801-f5d684604db4)
