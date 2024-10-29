@@ -8,7 +8,7 @@
 
 # Extracting the text data files
 
-Use GUT Archive Tools to extract (and later reimport) files from the TXR3 BUILD.DAT archive
+Use [GUT Archive Tools](https://github.com/igorciz777/GUTArchiveTools/releases/latest) to extract (and later reimport) files from the TXR3 BUILD.DAT archive
 
 ![0](https://github.com/user-attachments/assets/f5b8e0b1-252b-4c43-8e26-fc2f6ef11b7c)
 
@@ -44,7 +44,7 @@ Everytime you edit text, press the save button before switching to something els
 
 # Reimporting the text data files
 
-After you're done editing, simply close the program and reimport the files with GUT Archive Tools
+After you're done editing, simply close the program and reimport the files with [GUT Archive Tools](https://github.com/igorciz777/GUTArchiveTools/releases/latest)
 
 ![11](https://github.com/user-attachments/assets/58ae25ab-88ec-4e64-8a57-42b11a447feb)
 
