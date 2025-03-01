@@ -12,7 +12,14 @@ Use [GUT Archive Tools](https://github.com/igorciz777/GUTArchiveTools/releases/l
 
 ![0](https://github.com/user-attachments/assets/f5b8e0b1-252b-4c43-8e26-fc2f6ef11b7c)
 
-The text data is stored in `00026899.dat` and `00026900.dat`
+The text data is stored in:
+
+* `00026679.bin`
+* `00026680.bin`
+* `00026681.bin`
+* `00026682.bin`
+* `00026899.dat`
+* `00026900.dat`
 
 ![01](https://github.com/user-attachments/assets/bf42fe07-87f9-4cdc-b56c-ac59ec4c2019)
 
