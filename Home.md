@@ -33,7 +33,7 @@ The text data is stored in:
 
 The program will ask you to open the previously extracted files
 
-![1](https://github.com/user-attachments/assets/11c5dd39-e70c-4ea0-8801-f5d684604db4)
+![1_25](https://github.com/user-attachments/assets/c86173e7-80bf-46f0-9233-76b41aa82e38)
 
 Once you open the files you can simply edit the text that shows up in the text edit elements
 
